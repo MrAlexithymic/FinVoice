@@ -1,0 +1,190 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FinVoice Design System - Professional FinTech Aesthetic */
+
+@layer base {
+  :root {
+    /* Core Financial Brand Colors */
+    --background: 220 15% 97%;
+    --foreground: 220 15% 8%;
+
+    /* Card & Surface Colors */
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 8%;
+    --card-elevated: 220 25% 98%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 8%;
+
+    /* Primary Financial Blue */
+    --primary: 220 90% 56%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 220 90% 48%;
+    --primary-light: 220 90% 95%;
+
+    /* Success/Growth Green */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --success-light: 142 76% 95%;
+
+    /* Warning/Attention Orange */
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --warning-light: 38 92% 95%;
+
+    /* Secondary Neutral */
+    --secondary: 220 15% 94%;
+    --secondary-foreground: 220 15% 8%;
+
+    --muted: 220 15% 94%;
+    --muted-foreground: 220 15% 46%;
+
+    --accent: 220 90% 56%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 94%;
+    --ring: 220 90% 56%;
+
+    --radius: 0.75rem;
+
+    /* Financial Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(220 90% 56%), hsl(220 90% 48%));
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 36%), hsl(142 76% 28%));
+    --gradient-hero: linear-gradient(135deg, hsl(220 90% 56%) 0%, hsl(142 76% 36%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(220 25% 98%) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 2px 10px -2px hsl(220 15% 8% / 0.08);
+    --shadow-medium: 0 8px 30px -8px hsl(220 15% 8% / 0.12);
+    --shadow-strong: 0 15px 50px -12px hsl(220 15% 8% / 0.25);
+    --shadow-primary: 0 8px 30px -8px hsl(220 90% 56% / 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Mode Financial Colors */
+    --background: 220 15% 6%;
+    --foreground: 220 15% 92%;
+
+    --card: 220 15% 8%;
+    --card-foreground: 220 15% 92%;
+    --card-elevated: 220 15% 10%;
+
+    --popover: 220 15% 8%;
+    --popover-foreground: 220 15% 92%;
+
+    --primary: 220 90% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 220 90% 52%;
+    --primary-light: 220 90% 15%;
+
+    --success: 142 76% 40%;
+    --success-foreground: 0 0% 100%;
+    --success-light: 142 76% 15%;
+
+    --warning: 38 92% 55%;
+    --warning-foreground: 0 0% 100%;
+    --warning-light: 38 92% 15%;
+
+    --secondary: 220 15% 12%;
+    --secondary-foreground: 220 15% 92%;
+
+    --muted: 220 15% 12%;
+    --muted-foreground: 220 15% 54%;
+
+    --accent: 220 90% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 64%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 16%;
+    --input: 220 15% 12%;
+    --ring: 220 90% 60%;
+
+    /* Dark Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(220 90% 60%), hsl(220 90% 52%));
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 40%), hsl(142 76% 32%));
+    --gradient-hero: linear-gradient(135deg, hsl(220 90% 60%) 0%, hsl(142 76% 40%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(220 15% 8%) 0%, hsl(220 15% 10%) 100%);
+
+    --shadow-soft: 0 2px 10px -2px hsl(0 0% 0% / 0.3);
+    --shadow-medium: 0 8px 30px -8px hsl(0 0% 0% / 0.4);
+    --shadow-strong: 0 15px 50px -12px hsl(0 0% 0% / 0.6);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-success {
+    background: var(--gradient-success);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-strong {
+    box-shadow: var(--shadow-strong);
+  }
+
+  .shadow-primary {
+    box-shadow: var(--shadow-primary);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+}
